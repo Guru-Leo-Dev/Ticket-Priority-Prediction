@@ -1,0 +1,16 @@
+ticket_description,priority
+"System is running very slow when opening applications",High
+"Unable to login to the email portal",High
+"Request to install new software for team usage",Medium
+"Keyboard not working properly, some keys not responding",Medium
+"Forgot password, need to reset account",Low
+"VPN disconnects frequently during remote work",High
+"Printer is not printing the documents",Medium
+"Need access to shared team folder",Low
+"Application throws null pointer exception on submit",High
+"Request to upgrade laptop RAM",Medium
+"Mouse cursor is lagging occasionally",Low
+"Outlook crashing when sending large emails",High
+"Request for new monitor",Low
+"System update required for security compliance",Medium
+"Critical server down affecting production",High
